@@ -1,2 +1,2 @@
 # profile-picture
-myprofile
+myprofile.
